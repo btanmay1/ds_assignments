@@ -4,10 +4,7 @@
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square)
 
-```mermaid
-flowchart LR
-    A[Arrays] --> B[Searching<br/>and matrices] --> C[Stacks] --> D[Queues] --> E[Linked lists] --> F[Sorting] --> G[Trees<br/>and heaps]
-```
+<p align="center"><img src="docs/diagrams/topics.png" alt="Topics: Arrays, Searching and matrices, Stacks, Queues, Linked lists, Sorting, Trees and heaps" width="784"></p>
 
 | Assignment | Topic | Programs include |
 |:-:|---|---|
